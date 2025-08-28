@@ -1,0 +1,9 @@
+#!/bin/bash
+echo "chechking the battery health"
+read p1
+if [ $p1==1 ];then
+        echo "battery is good"
+else 
+    echo "battery need work"
+    fi
+    
